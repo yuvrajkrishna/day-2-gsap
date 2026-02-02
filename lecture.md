@@ -1,0 +1,1 @@
+# agar pin property use karni ho toh parent ko trigger karna hota hai 
